@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">Health Tracker</string>
+
+    <!-- Authentication -->
+    <string name="login">Log In</string>
+    <string name="register">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="already_have_account">Already have an account?</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard">Dashboard</string>
+    <string name="good_morning">Good morning</string>
+    <string name="good_afternoon">Good afternoon</string>
+    <string name="good_evening">Good evening</string>
+    <string name="today_medications">Today\'s Medications</string>
+    <string name="upcoming_reminders">Upcoming Reminders</string>
+    <string name="view_all">View All</string>
+    <string name="add_medication">Add Medication</string>
+    <string name="health_records">Health Records</string>
+    <string name="next_reminder">Next: %s</string>
+
+    <!-- Medications -->
+    <string name="medication_name">Medication Name</string>
+    <string name="dosage">Dosage</string>
+    <string name="frequency">Frequency</string>
+    <string name="reminder_times">Reminder Times</string>
+    <string name="start_date">Start Date</string>
+    <string name="end_date">End Date</string>
+    <string name="notes">Notes</string>
+    <string name="add_time">Add Time</string>
+    <string name="save_medication">Save Medication</string>
+    <string name="mark_taken">Mark as Taken</string>
+    <string name="skip">Skip</string>
+
+    <!-- Health Records -->
+    <string name="add_health_record">Add Health Record</string>
+    <string name="record_type">Record Type</string>
+    <string name="symptom">Symptom</string>
+    <string name="vital_sign">Vital Sign</string>
+    <string name="description">Description</string>
+    <string name="severity">Severity</string>
+    <string name="vital_type">Type of Vital Sign</string>
+    <string name="blood_pressure">Blood Pressure</string>
+    <string name="heart_rate">Heart Rate</string>
+    <string name="weight">Weight</string>
+    <string name="temperature">Temperature</string>
+    <string name="save_record">Save Record</string>
+
+    <!-- Reports -->
+    <string name="reports">Health Reports</string>
+    <string name="medication_adherence">Medication Adherence</string>
+    <string name="adherence_rate">%d%% adherence</string>
+    <string name="taken_doses">Taken: %d doses</string>
+    <string name="missed_doses">Missed: %d doses</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_medications">Medications</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_health">Health</string>
+    <string name="nav_profile">Profile</string>
+    <!-- Strings related to login -->
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome!"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
